@@ -1,0 +1,54 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="144" y1="112" x2="880" y2="912" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14213E"/>
+      <stop offset="1" stop-color="#09111F"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="320" y1="256" x2="736" y2="768" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6EE7FF"/>
+      <stop offset="0.52" stop-color="#3C8CFF"/>
+      <stop offset="1" stop-color="#1E4ED8"/>
+    </linearGradient>
+    <linearGradient id="wallet" x1="278" y1="366" x2="762" y2="706" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EDF6FF"/>
+      <stop offset="1" stop-color="#C7D9FF"/>
+    </linearGradient>
+    <linearGradient id="link" x1="418" y1="468" x2="622" y2="604" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C1730"/>
+      <stop offset="1" stop-color="#18305F"/>
+    </linearGradient>
+    <filter id="softGlow" x="202" y="186" width="620" height="620" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="22" result="effect1_foregroundBlur"/>
+    </filter>
+    <filter id="shadow" x="208" y="280" width="608" height="470" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="28"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.021 0 0 0 0 0.057 0 0 0 0 0.137 0 0 0 0.28 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect x="96" y="96" width="832" height="832" rx="208" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="276" fill="#0D1730" fill-opacity="0.6"/>
+
+  <g filter="url(#softGlow)">
+    <path d="M696 345C755.249 404.249 788.5 484.611 788.5 568.5C788.5 652.389 755.249 732.751 696 792C636.751 851.249 556.389 884.5 472.5 884.5C388.611 884.5 308.249 851.249 249 792" stroke="url(#ring)" stroke-width="76" stroke-linecap="round"/>
+    <path d="M777 312L777 505" stroke="url(#ring)" stroke-width="76" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M288 416C288 368.601 326.601 330 374 330H592L736 448V630C736 677.399 697.399 716 650 716H374C326.601 716 288 677.399 288 630V416Z" fill="url(#wallet)"/>
+    <path d="M592 330L736 448H642C614.386 448 592 425.614 592 398V330Z" fill="#D7E6FF"/>
+    <rect x="338" y="430" width="348" height="186" rx="93" fill="url(#link)"/>
+    <rect x="390" y="474" width="130" height="98" rx="49" stroke="url(#ring)" stroke-width="34"/>
+    <rect x="504" y="474" width="130" height="98" rx="49" stroke="url(#ring)" stroke-width="34"/>
+    <circle cx="512" cy="523" r="19" fill="#86DBFF"/>
+  </g>
+
+  <rect x="96" y="96" width="832" height="832" rx="208" stroke="white" stroke-opacity="0.06" stroke-width="6"/>
+</svg>

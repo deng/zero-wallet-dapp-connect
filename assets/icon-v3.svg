@@ -1,0 +1,42 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="132" y1="118" x2="914" y2="910" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10203E"/>
+      <stop offset="1" stop-color="#070E1A"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="296" y1="258" x2="760" y2="752" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#74E7FF"/>
+      <stop offset="0.55" stop-color="#428CFF"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="wallet" x1="328" y1="352" x2="692" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EEF5FF"/>
+      <stop offset="1" stop-color="#CEDDFF"/>
+    </linearGradient>
+    <filter id="shadow" x="180" y="190" width="664" height="664" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="20"/>
+      <feGaussianBlur stdDeviation="34"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.012 0 0 0 0 0.044 0 0 0 0 0.122 0 0 0 0.34 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect x="96" y="96" width="832" height="832" rx="208" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="292" fill="#0B1630" fill-opacity="0.62"/>
+
+  <g filter="url(#shadow)">
+    <path d="M734 512C734 634.607 634.607 734 512 734C389.393 734 290 634.607 290 512C290 389.393 389.393 290 512 290C572.347 290 627.064 314.089 667.107 353.205" stroke="url(#ring)" stroke-width="80" stroke-linecap="round"/>
+    <path d="M720 320V488" stroke="url(#ring)" stroke-width="80" stroke-linecap="round"/>
+    <path d="M364 442C364 405.549 393.549 376 430 376H582L660 452V582C660 618.451 630.451 648 594 648H430C393.549 648 364 618.451 364 582V442Z" fill="url(#wallet)"/>
+    <path d="M582 376L660 452H607C593.193 452 582 440.807 582 427V376Z" fill="#DDE9FF"/>
+    <rect x="426" y="468" width="172" height="88" rx="44" fill="#101D3A"/>
+    <rect x="452" y="494" width="50" height="36" rx="18" stroke="url(#ring)" stroke-width="22"/>
+    <rect x="522" y="494" width="50" height="36" rx="18" stroke="url(#ring)" stroke-width="22"/>
+    <circle cx="512" cy="512" r="15" fill="#8FE9FF"/>
+  </g>
+
+  <rect x="96" y="96" width="832" height="832" rx="208" stroke="white" stroke-opacity="0.06" stroke-width="6"/>
+</svg>
